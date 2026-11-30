@@ -29,19 +29,19 @@ Este projeto é independente: não é uma versão oficial de Friday Night Funkin
 
 ## Plano inicial
 
-- [ ] Preparar o ambiente PS2SDK.
-- [ ] Criar uma aplicação mínima e testar a inicialização no PS2/emulador.
+- [ ] Preparar e validar o ambiente PS2SDK.
+- [x] Criar o primeiro ponto de entrada em C e o módulo inicial de leitura do DualShock 2.
+- [ ] Compilar e testar o ELF no emulador/hardware.
 - [ ] Implementar renderização 2D.
-- [ ] Implementar leitura do controle DualShock 2.
 - [ ] Implementar reprodução e sincronização de áudio.
 - [ ] Criar o sistema básico de charts e notas.
 - [ ] Montar uma primeira música de teste.
 
 ## Compilação
 
-As instruções de compilação serão adicionadas quando a estrutura inicial e o primeiro programa de teste estiverem prontos.
+A configuração inicial está em [`Makefile`](Makefile), e o passo a passo está em [`docs/PS2_BUILD.md`](docs/PS2_BUILD.md). A build ainda não foi executada/validada neste ambiente.
 
-Para começar a preparar o ambiente, consulte o [guia oficial do PS2DEV](https://ps2dev.github.io/).
+Consulte também o [guia oficial do PS2DEV](https://ps2dev.github.io/).
 
 ## Créditos e licenças
 
