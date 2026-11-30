@@ -1,10 +1,11 @@
 # Roadmap
 
 ## Fase 1 — Base técnica
-- [ ] Definir toolchain e versão do PS2SDK.
-- [ ] Criar Makefile inicial.
-- [ ] Exibir uma tela básica no PS2/emulador.
-- [ ] Validar leitura de controles.
+- [ ] Definir e validar a versão/toolchain do PS2SDK.
+- [x] Criar Makefile inicial e ponto de entrada em C.
+- [ ] Compilar e validar o ELF no PS2/emulador.
+- [ ] Exibir uma tela básica com gsKit.
+- [x] Criar o primeiro módulo de polling do DualShock 2 (aguardando teste em execução).
 
 ## Fase 2 — Fundamentos do jogo
 - [ ] Sistema de estados/telas.
