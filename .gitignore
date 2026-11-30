@@ -1,0 +1,18 @@
+# Build outputs
+*.o
+*.a
+*.elf
+*.irx
+*.map
+*.lst
+
+# Generated build directories
+build/
+out/
+dist/
+
+# Editor / OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
